@@ -9,7 +9,7 @@ The site is not published yet. GitHub Pages is switched off on purpose until the
 - `index.html`: the whole site, one page with nine sections
 - `styles.css`: theme, layout and responsive rules
 - `script.js`: navigation, scroll reveal, accordions, screenshot galleries and the lightbox
-- `images/`: Search Console screenshots, with tool logos in `images/tools/`
+- `images/`: Search Console and Google Analytics screenshots, with tool logos in `images/tools/`
 - `robots.txt`: open to all crawlers
 
 ## Run it locally
@@ -24,6 +24,6 @@ Then visit `http://localhost:8000`.
 
 ## Notes
 
-Client names, URLs and revenue figures are intentionally left out. The Search Console screenshots are included as proof of the numbers, with property names cropped out.
+Client names, URLs and revenue figures are intentionally left out. The Search Console and Google Analytics screenshots are included as proof of the numbers, with property names cropped out.
 
 The site is plain HTML, CSS and JavaScript with no build step.
