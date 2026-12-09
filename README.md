@@ -2,7 +2,7 @@
 
 A personal portfolio site for Anish Maharjan, an SEO Executive and Strategist based in Kathmandu, Nepal.
 
-Live site: https://anishmaharjan0.github.io/Protfolio/
+The site is not published yet. GitHub Pages is switched off on purpose until the content is signed off.
 
 ## Files
 
