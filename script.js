@@ -60,13 +60,7 @@
     anchors.forEach(function (link) {
       link.addEventListener("click", function (e) {
         var id = link.getAttribute("href");
-        if (!id || id === "#") {
-          if (link.dataset.placeholder) {
-            e.preventDefault();
-            showNote(link, "Add your resume PDF and point this link at it.");
-          }
-          return;
-        }
+        if (!id || id === "#") return;
 
         var target = document.querySelector(id);
         if (!target) return;
@@ -84,21 +78,6 @@
         if (history.replaceState) history.replaceState(null, "", id);
       });
     });
-
-    /* Small inline note for placeholder links */
-    function showNote(link, message) {
-      var existing = link.parentNode.querySelector(".inline-note");
-      if (existing) existing.remove();
-
-      var note = document.createElement("span");
-      note.className = "inline-note";
-      note.textContent = message;
-      note.style.cssText =
-        "display:block;margin-top:6px;font-size:0.72rem;color:#B27400;line-height:1.4;";
-      link.parentNode.appendChild(note);
-
-      window.setTimeout(function () { note.remove(); }, 4000);
-    }
 
     /* --------------------------------------------------------
        4. Scroll spy for nav links

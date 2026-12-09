@@ -1206,17 +1206,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   word-break: break-word;
 }
 .contact-list a:hover { color: var(--blue-deep); }
-.soon {
-  font-family: "Gudea", sans-serif;
-  font-size: 0.66rem;
-  font-weight: 400;
-  color: #64748B;
-  border: 1px dashed var(--line-strong);
-  padding: 1px 6px;
-  border-radius: 6px;
-  margin-left: 6px;
-  vertical-align: 1px;
-}
 
 /* ============================================================
    FOOTER
