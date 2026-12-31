@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://anishmaharjan0.github.io/Protfolio/sitemap.xml
+Sitemap: https://anishmaharjan30.com.np/sitemap.xml

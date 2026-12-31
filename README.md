@@ -2,7 +2,7 @@
 
 A personal portfolio site for Anish Maharjan, a Semantic SEO Executive based in Kathmandu, Nepal.
 
-Live at [anishmaharjan0.github.io/Protfolio](https://anishmaharjan0.github.io/Protfolio/).
+Live at [anishmaharjan30.com.np](https://anishmaharjan30.com.np/).
 
 ## What's inside
 
